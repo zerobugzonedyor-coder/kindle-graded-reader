@@ -2,6 +2,22 @@
 
 All notable changes to this Skill are documented here.
 
+## [2.2.0] — 2026-12-29
+
+### Added
+- Cross-agent feedback protocol for ChatGPT, Pi, Claude Code, and other agents.
+- Append-only `progress/feedback-log.md` with a consistent feedback entry template and source attribution.
+- Learner-state update rules that separate observed evidence, interpretation, and calibration action.
+- Feedback IDs using the `FB-YYYYMMDD-NN` convention.
+
+### Changed
+- Skill workflow now requires agents to review feedback history and record learner-provided feedback.
+- Learner state now includes a concise current learning profile and links the diagnostic record to its feedback-log entry.
+
+### Notes
+- Logging is a repository workflow: an agent records feedback when it receives or is given that feedback and has repository access/write permission. Kindle reading behavior is not collected automatically by this Skill.
+- Author: ChatGPT, prepared from the user's approval and established learning workflow.
+
 ## [2.1.0] — 2026-12-29
 
 ### Added

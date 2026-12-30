@@ -71,3 +71,9 @@ This file is the append-only source log for learner feedback across ChatGPT, Pi,
 - Interpretation: Full comprehension and an Easy rating indicate that the current L0 text is comfortably accessible. The unreported vocabulary burden and reading-support dependence remain unknown.
 - Calibration action: Keep the next reader at L0 and increase only the text length modestly (target 75–90 words). Keep familiar high-frequency vocabulary and simple sentence structures while observing unknown-word burden.
 - State update: yes — the next-reader length target increases modestly; a persistent answer-key layout preference is added to the Skill.
+
+### Correction note — FB-20261229-02 (2026-12-29)
+
+- Additional evidence: Unknown words = 1
+- Source: learner clarification (via Grok)
+- Impact: Confirms low vocabulary burden for SER-0002; no change to calibration direction (remain L0, modest length increase).

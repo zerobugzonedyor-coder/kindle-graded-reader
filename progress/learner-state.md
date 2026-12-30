@@ -13,9 +13,9 @@ Last updated: 2026-12-29
 ## Current learning profile
 
 - Vocabulary burden was the main observed barrier in SER-0001.
-- SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes and judged Easy.
+- SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes, 1 unknown word, and judged Easy.
 - L0 material is now comfortably accessible at approximately 60 words; the next step is a modest increase in length while keeping vocabulary familiar and syntax simple.
-- Unknown-word count and dependence on Chinese support remain unreported for SER-0002.
+- Dependence on Chinese support remains unreported for SER-0002.
 - Continue evaluating comprehension, reading time, unknown-word burden, and the learner's own difficulty judgment together.
 
 ## Diagnostic history
@@ -38,8 +38,9 @@ Last updated: 2026-12-29
 - Comprehension: 3/3 (A, B, B)
 - Reading time: 5 minutes
 - Difficulty judgment: Easy
-- Unknown words / support dependence: not reported
-- Observation: all comprehension questions were answered correctly; the learner completed the text in 5 minutes and rated it Easy.
+- Unknown words: 1
+- Support dependence: not reported
+- Observation: all comprehension questions were answered correctly; the learner completed the text in 5 minutes, reported 1 unknown word, and rated it Easy.
 - Calibration outcome: retain L0 and increase the next text's length modestly to 75–90 words, keeping vocabulary familiar and sentence structures simple.
 - Feedback log: `FB-20261229-02`
 

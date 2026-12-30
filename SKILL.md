@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.1.0
+version: 2.2.0
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 
@@ -21,13 +21,14 @@ The primary outcome is independent reading comprehension. Vocabulary acquisition
 5. **Meaningful stories.** Use coherent situations and simple narrative movement, not disconnected example sentences.
 6. **Strategy inside practice.** Teach prediction, context clues, rereading, and gist through brief prompts.
 7. **Track evidence.** Keep series IDs, level, estimated length, diagnostic results, and calibration decisions.
-8. **Kindle usability.** Deliver a clean EPUB with navigable sections and readable typography.
+8. **Cross-agent continuity.** ChatGPT, Pi, Claude Code, and other agents use the same repository records and feedback protocol.
+9. **Kindle usability.** Deliver a clean EPUB with navigable sections and readable typography.
 
 ## Standard workflow
 
-### 1. Read learner state
+### 1. Read learner state and feedback history
 
-Review the latest progress record and diagnostic notes. Preserve established series numbering and the learner's current calibration.
+Review `progress/learner-state.md` and the latest relevant entries in `progress/feedback-log.md`. Preserve established series numbering and calibration decisions.
 
 ### 2. Select the next level
 
@@ -61,15 +62,19 @@ Generate a Kindle-compatible EPUB when file generation is available. Use semanti
 
 ### 6. Collect and record feedback
 
-Record:
-- reader ID and title;
+Use `progress/feedback-log.md` as the append-only cross-agent source log. Record learner-provided feedback from ChatGPT, Pi, Claude Code, or another agent.
+
+For each entry, record when available:
+- feedback ID, date, source agent/channel, reader ID and title;
 - level and approximate word count;
-- reading time;
-- comprehension score;
-- estimated unknown-word count;
-- whether unknown words blocked sentence or overall meaning;
-- learner's difficulty judgment and comments;
-- next-reader decision and rationale.
+- reading time and comprehension score;
+- estimated unknown-word count and whether unknown words blocked meaning;
+- learner's own difficulty judgment and relevant comments;
+- interpretation, calibration action, and whether learner state changed.
+
+Use `not reported` for missing measurements. Keep observed evidence, interpretation, and action clearly separated. Preserve the learner's meaning and avoid inventing data. Append chronologically; use a dated correction note to amend an earlier record while retaining its audit trail.
+
+After logging, update `progress/learner-state.md` when the current level, learning needs, or next-reader criteria materially change. Update the Skill or reference rules only when the operating method changes. Keep related log/state/specification edits together in one commit when supported; otherwise make sequential commits and cross-reference them in the changelog.
 
 ### 7. Calibrate the next reader
 
@@ -78,6 +83,7 @@ Apply the rules in `references/difficulty-calibration.md`. Keep the next step mo
 ## Series and version conventions
 
 - Reader IDs: `SER-0001`, `SER-0002`, sequential and never reused.
+- Feedback IDs: `FB-YYYYMMDD-NN`, unique by date and sequential within that date.
 - Each reader displays its ID, level, and title.
 - Skill specification uses semantic versioning: MAJOR for workflow/contract changes, MINOR for compatible capability additions, PATCH for clarifications and corrections.
 - Each specification change is recorded in `CHANGELOG.md` with date, version, author, and concise change summary.
@@ -103,3 +109,5 @@ Next planned reader:
 - `references/grading-framework.md`
 - `references/difficulty-calibration.md`
 - `references/reading-strategy.md`
+- `progress/learner-state.md`
+- `progress/feedback-log.md`

@@ -53,3 +53,21 @@ This file is the append-only source log for learner feedback across ChatGPT, Pi,
 - Interpretation: Correct answers coexisted with a high vocabulary burden; independent reading fluency is not yet established at this text difficulty.
 - Calibration action: Begin at L0 with a 50–80-word text, short simple SVO sentences, high-frequency vocabulary, approximately 2–3 potentially unfamiliar items, and brief Chinese support for essential meanings.
 - State update: yes — establishes the current starting point and next-reader criteria.
+
+### FB-20261229-02 — SER-0002
+
+- Date: 2026-12-29
+- Source: ChatGPT conversation
+- Reader: SER-0002 — My First Morning
+- Feedback type: reading result / difficulty / formatting preference
+- Observed evidence:
+  - Level: L0
+  - Approximate length: 60 words
+  - Reading time: 5 minutes
+  - Comprehension: 3/3 (A, B, B; all correct)
+  - Unknown words: not reported
+  - Meaning blocked: not reported
+- Learner feedback: "easy". Requested a less conspicuous Answer Key, placed after a clear separator line.
+- Interpretation: Full comprehension and an Easy rating indicate that the current L0 text is comfortably accessible. The unreported vocabulary burden and reading-support dependence remain unknown.
+- Calibration action: Keep the next reader at L0 and increase only the text length modestly (target 75–90 words). Keep familiar high-frequency vocabulary and simple sentence structures while observing unknown-word burden.
+- State update: yes — the next-reader length target increases modestly; a persistent answer-key layout preference is added to the Skill.

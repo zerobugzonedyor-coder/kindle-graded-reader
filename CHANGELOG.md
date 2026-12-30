@@ -2,6 +2,15 @@
 
 All notable changes to this Skill are documented here.
 
+## [2.2.1] — 2026-12-29
+
+### Changed
+- Added a restrained Answer Key presentation rule: keep answers at the end, place a clear divider before them, and use low-emphasis styling to reduce accidental spoilers.
+- Updated learner calibration after SER-0002: 3/3 correct, 5-minute reading time, Easy; keep L0 and increase the next reader's length modestly to 75–90 words.
+
+### Notes
+- Author: ChatGPT, based on learner feedback.
+
 ## [2.2.0] — 2026-12-29
 
 ### Added

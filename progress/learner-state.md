@@ -4,16 +4,19 @@ Last updated: 2026-12-29
 
 ## Current position
 
-- Next reader: `SER-0002 — My First Morning`
+- Latest completed reader: `SER-0002 — My First Morning`
+- Latest level: L0
+- Next reader: `SER-0003` (title to be assigned)
 - Target level: L0
-- Target length: 50–80 words
+- Target length: 75–90 words
 
 ## Current learning profile
 
-- Vocabulary burden is currently the main observed barrier to sentence-level comprehension.
-- Short, simple SVO sentences and familiar high-frequency words are the current design priority.
-- Brief Chinese support may clarify essential meanings; reduce it gradually as independent comprehension improves.
-- Correct comprehension answers should be considered alongside reading time, unknown-word burden, and the learner's own difficulty judgment.
+- Vocabulary burden was the main observed barrier in SER-0001.
+- SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes and judged Easy.
+- L0 material is now comfortably accessible at approximately 60 words; the next step is a modest increase in length while keeping vocabulary familiar and syntax simple.
+- Unknown-word count and dependence on Chinese support remain unreported for SER-0002.
+- Continue evaluating comprehension, reading time, unknown-word burden, and the learner's own difficulty judgment together.
 
 ## Diagnostic history
 
@@ -28,16 +31,29 @@ Last updated: 2026-12-29
 - Calibration outcome: start L0 with shorter text, simpler syntax, high-frequency vocabulary, and brief Chinese support for essential meanings.
 - Feedback log: `FB-20261229-01`
 
+### SER-0002 — My First Morning
+
+- Level: L0
+- Approximate length: 60 words
+- Comprehension: 3/3 (A, B, B)
+- Reading time: 5 minutes
+- Difficulty judgment: Easy
+- Unknown words / support dependence: not reported
+- Observation: all comprehension questions were answered correctly; the learner completed the text in 5 minutes and rated it Easy.
+- Calibration outcome: retain L0 and increase the next text's length modestly to 75–90 words, keeping vocabulary familiar and sentence structures simple.
+- Feedback log: `FB-20261229-02`
+
 ## Next-reader acceptance criteria
 
-- 50–80 words.
+- 75–90 words.
+- Remain at L0 for the next step.
 - Mostly short, simple SVO sentences.
 - Familiar everyday situation.
 - High-frequency vocabulary and natural repetition.
-- Approximately 2–3 potentially unfamiliar words.
-- Brief Chinese support for essential meanings.
+- Keep vocabulary difficulty stable while increasing length only.
+- Use brief Chinese support only where essential; observe whether it is needed.
 - Questions test basic gist and explicit details.
-- Kindle-ready EPUB with answers and vocabulary notes after the story.
+- Kindle-ready EPUB with vocabulary notes and an unobtrusive answer key at the end, separated by a clear divider.
 
 ## Update protocol
 

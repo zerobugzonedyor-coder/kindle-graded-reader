@@ -8,16 +8,23 @@ A personalized, adaptive English graded-reading system designed to build real re
 - Calibrate difficulty from actual reading feedback, especially unknown-word burden and comprehension.
 - Progress through a traceable L0–L6 learning sequence.
 - Integrate reading strategies into the reading experience.
-- Produce clean EPUB files suitable for Kindle and maintain a durable reading record.
+- Produce clean EPUB files suitable for Kindle and maintain a durable reading record across agents.
 
 ## Repository structure
 
-- `SKILL.md` — operating instructions for the Skill.
+- `SKILL.md` — operating instructions and cross-agent feedback protocol.
 - `references/` — level framework, calibration, methodology, language and Kindle standards.
 - `templates/` — reader and reading-record templates.
 - `validators/` — EPUB and reader quality checks.
-- `progress/` — current learner state and reading history.
+- `progress/learner-state.md` — current learner profile, diagnostic history, and next-reader criteria.
+- `progress/feedback-log.md` — append-only feedback history from ChatGPT, Pi, Claude Code, and other agents.
 - `CHANGELOG.md` — version history.
+
+## Feedback and continuity
+
+Agents use the same feedback format and append learner-provided feedback to `progress/feedback-log.md`. Meaningful changes to the learner's current needs or next-reader criteria are reflected in `progress/learner-state.md`.
+
+This is agent-assisted repository logging. Kindle reading behavior is not collected automatically; the learner must provide results or connect a separate data-collection workflow.
 
 ## Current learner calibration
 
@@ -37,7 +44,8 @@ The next reader starts at **L0**:
 2. Main Story
 3. Comprehension Check
 4. Vocabulary Notes
+5. Answers & Feedback
 
 ## Version
 
-Current specification: **2.1.0** (trial-ready; automation and validation components are being developed).
+Current specification: **2.2.0**.

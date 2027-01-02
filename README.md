@@ -30,13 +30,7 @@ This is agent-assisted repository logging. Kindle reading behavior is not collec
 
 The first diagnostic reader, `SER-0001 — A Small Garden`, was rated **Very Difficult**. The reader answered 2/2 comprehension questions correctly, spent about 10 minutes, and reported roughly 8 unfamiliar words in a text of about 90 words. Unknown vocabulary disrupted sentence-level understanding.
 
-The next reader starts at **L0**:
-- `SER-0002 — My First Morning`
-- Target length: 50–80 words
-- Short, clear, mostly simple SVO sentences
-- Target unfamiliar vocabulary: 2–3 items
-- Brief Chinese support for essential meanings
-- Kindle-ready EPUB as the default deliverable
+Latest recorded reader: **SER-0010 — The Little Plant**. Feedback from SER-0003–SER-0010 is recorded in `progress/feedback-log.md`; three consecutive readers (SER-0008–SER-0010) were rated Difficult. The next batch, `SER-0011`–`SER-0020`, remains at L0 with short, clear sentences, familiar vocabulary, contextual repetition, comprehension questions, and vocabulary notes. See `progress/learner-state.md` for current calibration and `readers/SER-0011-0020.md` for the reader batch.
 
 ## Default reader edition
 
@@ -48,4 +42,4 @@ The next reader starts at **L0**:
 
 ## Version
 
-Current specification: **2.2.0**.
+Current specification: **2.2.2**.

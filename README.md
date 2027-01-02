@@ -20,7 +20,8 @@ A personalized, adaptive English graded-reading system designed to build real re
 - `CHANGELOG.md` — version history.
 
 - `validators/validate_readers.py` — checks reader IDs, L0 story word counts, question count, and answer-key structure.\n- `validators/validate_epub.py` — checks EPUB ZIP integrity, package manifest, navigation document, and spine references.
-- `tools/build_epub.py` — builds a navigable EPUB 3 from a Markdown reader batch.\n- `.github/workflows/reader-quality.yml` — runs reader validation and unit tests on pushes, pull requests, and manual dispatch.\n\nThe validators check structural integrity only; they do not certify language quality or Kindle-device rendering. The quality workflow builds the current reader batch into an EPUB, validates it, and uploads it as a 30-day GitHub Actions artifact.
+- `tools/build_epub.py` — builds a navigable EPUB 3 from a Markdown reader batch.
+- `delivery/README.md` — defines delivery states and credential/recipient security boundaries.\n- `.github/workflows/reader-quality.yml` — runs reader validation and unit tests on pushes, pull requests, and manual dispatch.\n\nThe validators check structural integrity only; they do not certify language quality or Kindle-device rendering. The quality workflow builds the current reader batch into an EPUB, validates it, and uploads it as a 30-day GitHub Actions artifact.
 
 ## Feedback and continuity
 
@@ -44,4 +45,4 @@ Latest recorded reader: **SER-0010 — The Little Plant**. Feedback from SER-000
 
 ## Version
 
-Current specification: **2.4.0**.
+Current specification: **2.4.1**.

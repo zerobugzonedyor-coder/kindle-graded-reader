@@ -1,6 +1,18 @@
-# Changelog
+## [2.3.0] — 2027-01-02
 
-All notable changes to this Skill are documented here.
+### Added
+- Reader-batch validator for sequential IDs, L0 word-count bounds, question structure, and answer-key presence/shape.
+- EPUB structural validator for ZIP integrity, container metadata, package manifest, navigation document, and spine references.
+- GitHub Actions quality workflow and reader-validator unit tests.
+- Prospective feedback fields for translation dependence, rereading, independent gist summary, and context-guessing attempts.
+
+### Changed
+- Corrected the SER-0011–SER-0020 batch header to the current 60–75-word practical target within the formal L0 50–80-word band.
+- Updated the Skill and README to document the available validators and their limits.
+
+### Notes
+- New diagnostic fields are prospective; no historical learner data was fabricated or backfilled.
+- Structural validation does not replace editorial review or on-device Kindle rendering checks.
 
 ## [2.2.3] — 2027-01-02
 

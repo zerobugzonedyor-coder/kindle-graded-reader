@@ -13,6 +13,8 @@ Last updated: 2027-01-02
 
 ## Current learning profile
 
+- Formal provisional profile: [Learner Profile V1.0](learner-profile-v1.md), based on SER-0001–SER-0010. The current evidence supports staying at L0; vocabulary burden is the clearest observed constraint, while fluency, translation dependence, and vocabulary retention remain unmeasured.
+
 - Vocabulary burden was the main observed barrier in SER-0001.
 - SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes, 1 unknown word, and judged Easy. Later feedback from SER-0003–SER-0010 shows variable vocabulary burden and three consecutive Difficult ratings in SER-0008–SER-0010.
 - Reading difficulty is variable: SER-0004–SER-0006 were rated Just right/Easy, while SER-0008–SER-0010 were rated Difficult with 5–9 reported unknown words. Keep L0 and prioritize familiar vocabulary, contextual repetition, and short clear syntax.

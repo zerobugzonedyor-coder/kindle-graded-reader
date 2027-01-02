@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.2.3
+version: 2.3.0
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 
@@ -58,7 +58,7 @@ Default reader order:
 4. Vocabulary Notes — only useful words, brief explanations, and contextual examples.
 5. Answers & Feedback — answer key and a short learner feedback record prompt, placed at the end so the first reading remains uninterrupted.
 
-Generate a Kindle-compatible EPUB when file generation is available. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
+Run `python validators/validate_readers.py readers` before packaging. When an EPUB file is produced, run `python validators/validate_epub.py path/to/book.epub`. These validators check structure and packaging integrity; they do not judge literary quality, factual correctness, or actual Kindle rendering.\n\nGenerate a Kindle-compatible EPUB when file generation is available. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
 
 ### 6. Collect and record feedback
 
@@ -72,7 +72,7 @@ For each entry, record when available:
 - learner's own difficulty judgment and relevant comments;
 - interpretation, calibration action, and whether learner state changed.
 
-Use `not reported` for missing measurements. Keep observed evidence, interpretation, and action clearly separated. Preserve the learner's meaning and avoid inventing data. Append chronologically; use a dated correction note to amend an earlier record while retaining its audit trail.
+Use `not reported` for missing measurements. Keep observed evidence, interpretation, and action clearly separated. The added fluency/strategy fields are prospective; never infer or backfill them for earlier readers. Preserve the learner's meaning and avoid inventing data. Append chronologically; use a dated correction note to amend an earlier record while retaining its audit trail.
 
 After logging, update `progress/learner-state.md` when the current level, learning needs, or next-reader criteria materially change. Update the Skill or reference rules only when the operating method changes. Keep related log/state/specification edits together in one commit when supported; otherwise make sequential commits and cross-reference them in the changelog.
 

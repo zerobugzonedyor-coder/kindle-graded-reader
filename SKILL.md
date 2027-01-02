@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.4.1
+version: 2.4.2
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 
@@ -58,7 +58,7 @@ Default reader order:
 4. Vocabulary Notes — only useful words, brief explanations, and contextual examples.
 5. Answers & Feedback — answer key and a short learner feedback record prompt, placed at the end so the first reading remains uninterrupted.
 
-Run `python validators/validate_readers.py readers` before packaging. When an EPUB file is produced, run `python validators/validate_epub.py path/to/book.epub`. These validators check structure and packaging integrity; they do not judge literary quality, factual correctness, or actual Kindle rendering.\n\nGenerate a Kindle-compatible EPUB with `python tools/build_epub.py readers/SER-XXXX-YYYY.md --output dist/book.epub`. Then run `python validators/validate_epub.py dist/book.epub`. The GitHub Actions workflow builds the current SER-0011–SER-0020 batch and stores the EPUB as a downloadable artifact for 30 days. This does not send email or prove Kindle receipt; follow `delivery/README.md` for the delivery-state and security boundary. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
+Run `python validators/validate_readers.py readers` before packaging. When an EPUB file is produced, run `python validators/validate_epub.py path/to/book.epub`. These validators check structure and packaging integrity; they do not judge literary quality, factual correctness, or actual Kindle rendering.\n\nGenerate a Kindle-compatible EPUB with `python tools/build_epub.py readers/SER-XXXX-YYYY.md --output dist/book.epub`. Then run `python validators/validate_epub.py dist/book.epub`. The GitHub Actions workflow builds and validates EPUBs for SER-0011–SER-0020 and SER-0021–SER-0050, then stores both as a downloadable artifact for 30 days. This does not send email or prove Kindle receipt; follow `delivery/README.md` for the delivery-state and security boundary. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
 
 ### 6. Collect and record feedback
 
@@ -91,7 +91,7 @@ Apply the rules in `references/difficulty-calibration.md`. Keep the next step mo
 
 ## Current learner state
 
-The initial diagnostic `SER-0001 — A Small Garden` was judged Very Difficult due to unfamiliar vocabulary. Later feedback for SER-0003–SER-0010 shows variable lexical burden and three consecutive Difficult ratings in SER-0008–SER-0010. Keep the learner at L0 for the next step; use approximately 60–75 words within the L0 framework's 50–80-word band, familiar high-frequency vocabulary, short clear sentences, natural repetition, and contextual support. Reassess after SER-0013 and again after SER-0020 before considering a level increase. The current reader batch is `readers/SER-0011-0020.md`.
+The initial diagnostic `SER-0001 — A Small Garden` was judged Very Difficult due to unfamiliar vocabulary. Later feedback for SER-0003–SER-0010 shows variable lexical burden and three consecutive Difficult ratings in SER-0008–SER-0010. Keep the learner at L0 for the next step; use approximately 60–75 words within the L0 framework's 50–80-word band, familiar high-frequency vocabulary, short clear sentences, natural repetition, and contextual support. Reassess after SER-0013 and again after SER-0020 before considering a level increase. The current authored batches are `readers/SER-0011-0020.md` and `readers/SER-0021-0050.md`. SER-0010 remains the latest reader with recorded learner feedback; do not treat authored readers as completed or infer level advancement from their existence.
 
 ## References
 

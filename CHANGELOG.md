@@ -2,6 +2,17 @@
 
 All notable changes to this Skill are documented here.
 
+## [2.2.3] — 2027-01-02
+
+### Changed
+- Aligned the Skill version with the repository's 2.2.2 specification baseline and this corrective patch.
+- Resolved the L0 length conflict: the formal band remains 50–80 words; the practical target for the current learner is 60–75 words.
+- Clarified that the existing SER-0011–SER-0020 batch (59–67 words per story) remains valid L0 material and should not be mechanically expanded.
+- Set calibration checkpoints after SER-0013 and SER-0020.
+
+### Notes
+- This patch corrects specification drift; it does not change the authored reader batch or claim a formal CEFR equivalence.
+
 ## [2.2.2] — 2027-01-02
 
 ### Added

@@ -4,9 +4,10 @@ Last updated: 2027-01-02
 
 ## Current position
 
-- Latest completed reader: `SER-0010 — The Little Plant`
-- Latest level: L0
-- Next reader: `SER-0011` (see `readers/SER-0011-0020.md`)
+- Latest reader with recorded learner feedback: `SER-0010 — The Little Plant`
+- Latest authored reader: `SER-0050 — A Good Place to Begin`
+- Latest level with learner evidence: L0
+- Next reader to complete: `SER-0011` (see `readers/SER-0011-0020.md`); SER-0021–SER-0050 are also authored and available, but not yet recorded as read.
 - Target level: L0
 - Target length: approximately 60–75 words (within the L0 range of 50–80 words)
 
@@ -89,4 +90,10 @@ Feedback was supplied as a consolidated batch; individual reading dates were not
 
 ## Next-reader planning note
 
-The SER-0011–SER-0020 batch is already authored at L0, with observed story lengths of 59–67 words. Keep this batch as a conservative continuation; do not expand it merely to meet the superseded 75–90-word target. Reassess after SER-0013 and again after SER-0020. Future L0 readers should generally target 60–75 words, remaining within the formal 50–80-word band.
+The SER-0011–SER-0020 batch is authored at L0, with story lengths of 59–67 words. The SER-0021–SER-0050 batch is also authored at L0, with story lengths of 57–66 words. These are conservative continuations, not evidence of learner completion or level advancement. Because feedback for SER-0011–SER-0020 has not yet been recorded, retain L0 across the new batch. Reassess after SER-0013, after SER-0020, and again after SER-0030 using actual learner feedback. Future L0 readers should generally target 60–75 words, remaining within the formal 50–80-word band.
+
+## Authored batch status — 2027-01-02
+
+- `readers/SER-0021-0050.md`: 30 original L0 readers, each 57–66 story words, three comprehension questions, vocabulary notes, and answer key.
+- Authored/published does not mean read, answered, EPUB-validated, emailed, or received on Kindle. Record each state only after evidence is available.
+- The quality workflow now builds and validates EPUBs for both SER-0011–SER-0020 and SER-0021–SER-0050 and uploads them as a 30-day artifact.

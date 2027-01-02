@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.4.0
+version: 2.4.1
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 
@@ -58,7 +58,7 @@ Default reader order:
 4. Vocabulary Notes — only useful words, brief explanations, and contextual examples.
 5. Answers & Feedback — answer key and a short learner feedback record prompt, placed at the end so the first reading remains uninterrupted.
 
-Run `python validators/validate_readers.py readers` before packaging. When an EPUB file is produced, run `python validators/validate_epub.py path/to/book.epub`. These validators check structure and packaging integrity; they do not judge literary quality, factual correctness, or actual Kindle rendering.\n\nGenerate a Kindle-compatible EPUB with `python tools/build_epub.py readers/SER-XXXX-YYYY.md --output dist/book.epub`. Then run `python validators/validate_epub.py dist/book.epub`. The GitHub Actions workflow builds the current SER-0011–SER-0020 batch and stores the EPUB as a downloadable artifact for 30 days. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
+Run `python validators/validate_readers.py readers` before packaging. When an EPUB file is produced, run `python validators/validate_epub.py path/to/book.epub`. These validators check structure and packaging integrity; they do not judge literary quality, factual correctness, or actual Kindle rendering.\n\nGenerate a Kindle-compatible EPUB with `python tools/build_epub.py readers/SER-XXXX-YYYY.md --output dist/book.epub`. Then run `python validators/validate_epub.py dist/book.epub`. The GitHub Actions workflow builds the current SER-0011–SER-0020 batch and stores the EPUB as a downloadable artifact for 30 days. This does not send email or prove Kindle receipt; follow `delivery/README.md` for the delivery-state and security boundary. Use semantic headings, a linked table of contents, comfortable spacing, and no decorative clutter. Also provide a concise plain-text preview in chat.
 
 ### 6. Collect and record feedback
 

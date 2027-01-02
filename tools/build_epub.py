@@ -5,7 +5,7 @@ import argparse, html, re, uuid, zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-HEADING = re.compile(r"^## (SER-\\d{4}) — (.+?)\\s*$", re.MULTILINE)
+HEADING = re.compile(r"^## (SER-\d{4}) — (.+?)\s*$", re.MULTILINE)
 
 def parse_readers(source: str) -> list[dict[str, str]]:
     matches = list(HEADING.finditer(source))
@@ -13,8 +13,8 @@ def parse_readers(source: str) -> list[dict[str, str]]:
     for index, match in enumerate(matches):
         end = matches[index + 1].start() if index + 1 < len(matches) else len(source)
         section = source[match.end():end].strip()
-        level = re.search(r"\\*\\*Level:\\*\\*\\s*(L[0-6])", section)
-        story = re.search(r"\\*\\*Level:\\*\\*\\s*L[0-6]\\s*(.*?)(?=\\*\\*Comprehension Check\\*\\*)", section, re.S)
+        level = re.search(r"\*\*Level:\*\*\s*(L[0-6])", section)
+        story = re.search(r"\*\*Level:\*\*\s*L[0-6]\s*(.*?)(?=\*\*Comprehension Check\*\*)", section, re.S)
         if not level or not story:
             raise ValueError(f"{match.group(1)}: missing level or story")
         readers.append({"id": match.group(1), "title": match.group(2).strip(),
@@ -26,7 +26,7 @@ def parse_readers(source: str) -> list[dict[str, str]]:
 
 def inline(value: str) -> str:
     value = html.escape(value.strip())
-    return re.sub(r"\\*\\*(.+?)\\*\\*", r"<strong>\\1</strong>", value)
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", value)
 
 def markdown_block(value: str) -> str:
     out, in_list = [], False
@@ -40,7 +40,7 @@ def markdown_block(value: str) -> str:
         elif line.startswith("**Answer Key:**"):
             if in_list: out.append("</ul>"); in_list = False
             out.append(f'<p class="answer-key">{inline(line)}</p>')
-        elif re.match(r"^\\d+\\.\\s+", line):
+        elif re.match(r"^\d+\.\s+", line):
             if in_list: out.append("</ul>"); in_list = False
             out.append(f'<p class="question">{inline(line)}</p>')
         elif line.startswith("- "):
@@ -50,11 +50,11 @@ def markdown_block(value: str) -> str:
             if in_list: out.append("</ul>"); in_list = False
             out.append(f"<p>{inline(line)}</p>")
     if in_list: out.append("</ul>")
-    return "\\n".join(out)
+    return "\n".join(out)
 
 def xhtml(title: str, body: str) -> str:
     return f'''<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en">
 <head><title>{html.escape(title)}</title><link rel="stylesheet" type="text/css" href="styles/book.css"/></head>
 <body>{body}</body></html>'''
 

@@ -91,18 +91,7 @@ Apply the rules in `references/difficulty-calibration.md`. Keep the next step mo
 
 ## Current learner state
 
-The diagnostic reader `SER-0001 — A Small Garden` was approximately 90 words. The learner answered 2/2 comprehension questions correctly, took about 10 minutes, and reported approximately 8 unfamiliar words. The reader was judged **Very Difficult**; unfamiliar vocabulary materially disrupted sentence comprehension.
-
-Next planned reader:
-- ID: `SER-0002`
-- Title: `My First Morning`
-- Level: `L0`
-- Target: 50–80 words
-- Short, clear, mostly simple SVO sentences
-- Familiar, high-frequency vocabulary
-- Target unfamiliar vocabulary: about 2–3 items
-- Brief Chinese support for essential meanings
-- Gradually reduce Chinese support as independent comprehension improves
+The initial diagnostic `SER-0001 — A Small Garden` was judged Very Difficult due to unfamiliar vocabulary. Later feedback for SER-0003–SER-0010 shows variable lexical burden and three consecutive Difficult ratings in SER-0008–SER-0010. Keep the learner at L0 for the next step; use approximately 75–90 words, familiar high-frequency vocabulary, short clear sentences, natural repetition, and contextual support. Reassess after SER-0011 before considering a level increase. The current reader batch is `readers/SER-0011-0020.md`.
 
 ## References
 

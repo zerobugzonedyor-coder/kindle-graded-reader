@@ -24,6 +24,8 @@ jobs:
       - name: Run validator unit tests
         working-directory: validators
         run: python -m unittest -v
+      - name: Confirm SER-0021 to SER-0050 batch count
+        run: test "$(grep -c '^## SER-' readers/SER-0021-0050.md)" -eq 30
       - name: Build Kindle EPUB SER-0011 to SER-0020
         run: python tools/build_epub.py readers/SER-0011-0020.md --output dist/Kindle_Graded_Reader_SER-0011_to_SER-0020.epub --title "Kindle Graded Reader — Stories 11–20"
       - name: Validate EPUB SER-0011 to SER-0020

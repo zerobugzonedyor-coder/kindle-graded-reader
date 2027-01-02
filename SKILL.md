@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.3.0
+version: 2.4.0
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 

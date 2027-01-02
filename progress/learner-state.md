@@ -4,17 +4,17 @@ Last updated: 2027-01-02
 
 ## Current position
 
-- Latest completed reader: `SER-0002 — My First Morning`
+- Latest completed reader: `SER-0010 — The Little Plant`
 - Latest level: L0
-- Next reader: `SER-0003` (title to be assigned)
+- Next reader: `SER-0011` (see `readers/SER-0011-0020.md`)
 - Target level: L0
-- Target length: 75–90 words
+- Target length: approximately 75–90 words
 
 ## Current learning profile
 
 - Vocabulary burden was the main observed barrier in SER-0001.
-- SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes, 1 unknown word, and judged Easy.
-- L0 material is now comfortably accessible at approximately 60 words; the next step is a modest increase in length while keeping vocabulary familiar and syntax simple.
+- SER-0002 was completed with 3/3 comprehension answers correct in 5 minutes, 1 unknown word, and judged Easy. Later feedback from SER-0003–SER-0010 shows variable vocabulary burden and three consecutive Difficult ratings in SER-0008–SER-0010.
+- Reading difficulty is variable: SER-0004–SER-0006 were rated Just right/Easy, while SER-0008–SER-0010 were rated Difficult with 5–9 reported unknown words. Keep L0 and prioritize familiar vocabulary, contextual repetition, and short clear syntax.
 - Dependence on Chinese support remains unreported for SER-0002.
 - Continue evaluating comprehension, reading time, unknown-word burden, and the learner's own difficulty judgment together.
 

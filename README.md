@@ -42,4 +42,4 @@ Latest recorded reader: **SER-0010 — The Little Plant**. Feedback from SER-000
 
 ## Version
 
-Current specification: **2.2.2**.
+Current specification: **2.2.3**.

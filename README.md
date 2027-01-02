@@ -19,7 +19,7 @@ A personalized, adaptive English graded-reading system designed to build real re
 - `progress/feedback-log.md` — append-only feedback history from ChatGPT, Pi, Claude Code, and other agents.
 - `CHANGELOG.md` — version history.
 
-Reader templates and automated validators are not yet implemented; they are planned improvements, not current repository capabilities.
+- `validators/validate_readers.py` — checks reader IDs, L0 story word counts, question count, and answer-key structure.\n- `validators/validate_epub.py` — checks EPUB ZIP integrity, package manifest, navigation document, and spine references.\n- `.github/workflows/reader-quality.yml` — runs reader validation and unit tests on pushes, pull requests, and manual dispatch.\n\nThe validators check structural integrity only; they do not certify language quality or Kindle-device rendering. EPUB validation is available as a local command and is not yet wired to a committed EPUB build artifact.
 
 ## Feedback and continuity
 
@@ -43,4 +43,4 @@ Latest recorded reader: **SER-0010 — The Little Plant**. Feedback from SER-000
 
 ## Version
 
-Current specification: **2.2.3**.
+Current specification: **2.3.0**.

@@ -1,3 +1,17 @@
+## [2.4.2] — 2027-01-02
+
+### Added
+- Authored 30 additional L0 readers, SER-0021–SER-0050, each with three comprehension questions, vocabulary notes, and an answer key.
+- Extended the GitHub Actions quality workflow to build, validate, and upload EPUBs for both SER-0011–SER-0020 and SER-0021–SER-0050.
+
+### Changed
+- Updated learner-state and repository documentation to distinguish the latest reader with recorded feedback (SER-0010) from the latest authored reader (SER-0050).
+- Kept the new batch at L0 because feedback for SER-0011–SER-0020 has not yet been recorded; no level advancement is inferred.
+
+### Notes
+- Story lengths in the new batch are 57–66 words, within the formal L0 50–80-word range.
+- GitHub Actions EPUB validation and Kindle delivery remain separate states; email sending and Kindle receipt are not claimed.
+
 ## [2.4.1] — 2027-01-02
 
 ### Added

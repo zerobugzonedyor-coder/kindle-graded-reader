@@ -2,6 +2,19 @@
 
 All notable changes to this Skill are documented here.
 
+## [2.2.2] — 2027-01-02
+
+### Added
+- Recorded learner feedback for SER-0003 through SER-0010 in the append-only feedback log.
+- Added the authored L0 reader batch SER-0011 through SER-0020.
+
+### Changed
+- Updated learner state and repository overview to reflect SER-0010 as the latest recorded reader and the conservative L0 continuation after three consecutive Difficult ratings.
+
+### Notes
+- Answer selections were preserved, but correctness was not independently verified because answer keys for SER-0003–SER-0010 were not supplied.
+- Individual reading dates were not supplied; entries are marked accordingly.
+
 ## [2.2.1] — 2026-12-29
 
 ### Changed

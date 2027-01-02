@@ -1,6 +1,6 @@
 ---
 name: kindle-graded-reader
-version: 2.2.1
+version: 2.2.3
 description: Create adaptive, level-appropriate English graded readers and Kindle-ready EPUBs, calibrating difficulty from the learner's actual reading feedback.
 ---
 
@@ -91,7 +91,7 @@ Apply the rules in `references/difficulty-calibration.md`. Keep the next step mo
 
 ## Current learner state
 
-The initial diagnostic `SER-0001 — A Small Garden` was judged Very Difficult due to unfamiliar vocabulary. Later feedback for SER-0003–SER-0010 shows variable lexical burden and three consecutive Difficult ratings in SER-0008–SER-0010. Keep the learner at L0 for the next step; use approximately 75–90 words, familiar high-frequency vocabulary, short clear sentences, natural repetition, and contextual support. Reassess after SER-0011 before considering a level increase. The current reader batch is `readers/SER-0011-0020.md`.
+The initial diagnostic `SER-0001 — A Small Garden` was judged Very Difficult due to unfamiliar vocabulary. Later feedback for SER-0003–SER-0010 shows variable lexical burden and three consecutive Difficult ratings in SER-0008–SER-0010. Keep the learner at L0 for the next step; use approximately 60–75 words within the L0 framework's 50–80-word band, familiar high-frequency vocabulary, short clear sentences, natural repetition, and contextual support. Reassess after SER-0013 and again after SER-0020 before considering a level increase. The current reader batch is `readers/SER-0011-0020.md`.
 
 ## References
 

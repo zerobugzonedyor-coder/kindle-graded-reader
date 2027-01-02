@@ -1,6 +1,6 @@
 # Learner State
 
-Last updated: 2026-12-29
+Last updated: 2027-01-02
 
 ## Current position
 
@@ -61,3 +61,32 @@ Last updated: 2026-12-29
 - Update this file only when new evidence materially changes the learner's current profile, level, or next-reader criteria.
 - Keep individual feedback entries in `feedback-log.md`; do not replace the historical log with a summary.
 - Record the evidence and rationale for each meaningful calibration change.
+
+## Additional diagnostic history: SER-0003–SER-0010
+
+Feedback was supplied as a consolidated batch; individual reading dates were not provided. Answer selections are preserved, but correctness cannot be confirmed because the answer keys were not supplied.
+
+| Reader | Reading time | Unknown words (reported) | Difficulty |
+|---|---:|---:|---|
+| SER-0003 — Walk to the Park | 5 min | 7 | About right |
+| SER-0004 — The Red Lunch Box | 3 min | 2 | Just right |
+| SER-0005 — A Rainy Day | 3 min | 2 | Just right |
+| SER-0006 — A Rainy Day | 3.5 min | 2 | Easy |
+| SER-0007 — At the Market | 3.8 min | 6 | Just right |
+| SER-0008 — The Lost Key | 4 min | 9 | Difficult |
+| SER-0009 — The Lost Key | 3.5 min | 5 | Difficult |
+| SER-0010 — The Little Plant | 5.5 min | 8 | Difficult |
+
+### Observations and data-quality notes
+
+- Vocabulary burden varies substantially (2–9 reported unknown words); the learner's difficulty judgment does not map to word count alone.
+- SER-0008 to SER-0010 show repeated Difficult ratings with 5–9 unknown words. Do not increase difficulty until lexical load and comprehension support are reviewed.
+- SER-0005 reports 2 unknown words but lists six candidate words/expressions. Preserve the discrepancy; do not silently change the stated count.
+- SER-0003 reports seven unknown words and identifies one difficult sentence, but does not provide the full unknown-word list.
+- Titles repeat for SER-0005/SER-0006 and SER-0008/SER-0009. Keep the distinct sequential Reader IDs.
+- The selected answers are recorded in feedback-log.md. Correctness is unverified because answer keys were not supplied.
+- Dates for SER-0003–SER-0010 were not supplied.
+
+## Next-reader planning note
+
+The next planned reader is SER-0011. Given the three consecutive Difficult ratings from SER-0008 to SER-0010, retain a conservative difficulty profile: use familiar high-frequency vocabulary, short clear sentences, contextual repetition, and avoid increasing multiple difficulty dimensions at once. Reassess after SER-0011 before considering a level increase.

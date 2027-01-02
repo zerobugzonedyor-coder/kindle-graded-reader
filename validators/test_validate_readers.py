@@ -7,7 +7,7 @@ from validate_readers import story_word_count, validate_file
 
 class ReaderValidatorTests(unittest.TestCase):
     def test_word_count_handles_contractions(self):
-        self.assertEqual(story_word_count("Mia's bag is red. Don't run!"), 5)
+        self.assertEqual(story_word_count("Mia's bag is red. Don't run!"), 6)
 
     def test_valid_reader(self):
         story = " ".join(["Mia", "has", "a", "red", "bag"] * 10)

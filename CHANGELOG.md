@@ -1,3 +1,13 @@
+## [2.4.0] — 2027-01-02
+
+### Added
+- Reproducible EPUB 3 builder with a text cover, linked table of contents, chapter files, semantic headings, and readable stylesheet.
+- CI now builds the SER-0011–SER-0020 EPUB, validates the generated file, and uploads it as a 30-day workflow artifact.
+
+### Notes
+- This workflow produces and validates an EPUB artifact; it does not send email or confirm Kindle delivery.
+- The cover is typographic, not an image cover. Device-specific visual QA remains a manual step.
+
 ## [2.3.0] — 2027-01-02
 
 ### Added

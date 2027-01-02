@@ -13,12 +13,13 @@ A personalized, adaptive English graded-reading system designed to build real re
 ## Repository structure
 
 - `SKILL.md` — operating instructions and cross-agent feedback protocol.
-- `references/` — level framework, calibration, methodology, language and Kindle standards.
-- `templates/` — reader and reading-record templates.
-- `validators/` — EPUB and reader quality checks.
+- `references/` — level framework, calibration, and reading strategy.
+- `readers/` — authored graded-reader batches.
 - `progress/learner-state.md` — current learner profile, diagnostic history, and next-reader criteria.
 - `progress/feedback-log.md` — append-only feedback history from ChatGPT, Pi, Claude Code, and other agents.
 - `CHANGELOG.md` — version history.
+
+Reader templates and automated validators are not yet implemented; they are planned improvements, not current repository capabilities.
 
 ## Feedback and continuity
 

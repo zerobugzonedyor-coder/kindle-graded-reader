@@ -8,7 +8,7 @@ Last updated: 2027-01-02
 - Latest level: L0
 - Next reader: `SER-0011` (see `readers/SER-0011-0020.md`)
 - Target level: L0
-- Target length: approximately 75–90 words
+- Target length: approximately 60–75 words (within the L0 range of 50–80 words)
 
 ## Current learning profile
 
@@ -41,12 +41,12 @@ Last updated: 2027-01-02
 - Unknown words: 1
 - Support dependence: not reported
 - Observation: all comprehension questions were answered correctly; the learner completed the text in 5 minutes, reported 1 unknown word, and rated it Easy.
-- Calibration outcome: retain L0 and increase the next text's length modestly to 75–90 words, keeping vocabulary familiar and sentence structures simple.
+- Calibration outcome: retain L0 and increase the next text's length modestly while staying within the L0 range of 50–80 words, keeping vocabulary familiar and sentence structures simple.
 - Feedback log: `FB-20261229-02`
 
 ## Next-reader acceptance criteria
 
-- 75–90 words.
+- 60–75 words, within the L0 range of 50–80 words.
 - Remain at L0 for the next step.
 - Mostly short, simple SVO sentences.
 - Familiar everyday situation.
@@ -89,4 +89,4 @@ Feedback was supplied as a consolidated batch; individual reading dates were not
 
 ## Next-reader planning note
 
-The next planned reader is SER-0011. Given the three consecutive Difficult ratings from SER-0008 to SER-0010, retain a conservative difficulty profile: use familiar high-frequency vocabulary, short clear sentences, contextual repetition, and avoid increasing multiple difficulty dimensions at once. Reassess after SER-0011 before considering a level increase.
+The SER-0011–SER-0020 batch is already authored at L0, with observed story lengths of 59–67 words. Keep this batch as a conservative continuation; do not expand it merely to meet the superseded 75–90-word target. Reassess after SER-0013 and again after SER-0020. Future L0 readers should generally target 60–75 words, remaining within the formal 50–80-word band.

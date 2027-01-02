@@ -1,3 +1,13 @@
+## [2.4.1] — 2027-01-02
+
+### Added
+- End-to-end unit test that builds the current reader batch and validates the resulting EPUB.
+- Kindle delivery-state protocol, explicitly separating build validation, provider acceptance, and confirmed Kindle receipt.
+
+### Security
+- Documented that recipient addresses and mail credentials must never be committed to the public repository.
+- Email sending remains a separate, explicitly authorized step; no automatic sending was enabled.
+
 ## [2.4.0] — 2027-01-02
 
 ### Added
